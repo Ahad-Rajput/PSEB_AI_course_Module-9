@@ -1,0 +1,7 @@
+requests: 55
+versions: ['1.0.0']
+error rate: 9.1%
+P95 latency: 0.163 ms
+mean text length reference: 24.4, current: 145.1, change: 495%
+ALERT: error rate 9.1% above 5%
+ALERT: input drift detected (text length changed a lot)

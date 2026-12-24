@@ -6,7 +6,7 @@ import mlflow
 
 from evaluate import evaluate
 
-mlflow.set_tracking_uri("file:./mlruns")
+mlflow.set_tracking_uri("sqlite:///mlflow.db")
 mlflow.set_experiment("sentiment-service")
 
 
