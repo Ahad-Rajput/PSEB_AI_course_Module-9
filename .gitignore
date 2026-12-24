@@ -1,7 +1,5 @@
-mlruns/
 logs/
 __pycache__/
 .pytest_cache/
 current_version.txt
 mlflow.db
-mlruns/
